@@ -3,22 +3,22 @@ The following can be passed to the tool to adjust behaviour or output
 ## <path>
 Relative or absolute paths to files to be processed.  
 A path may contain `*` in a file name for simple wildcard matches (e.g. `interop_test/lib_*.cpp`).
-## --gml <path>
+## --gml \<path>
 Path to the auto-generated GML file to be repopulated.
-## --cpp <path>
+## --cpp \<path>
 Path to the auto-generated C++ file to be repopulated.
-## --index <path>  
+## --index \<path>  
 Processes a file, but does not copy structs from it.
-## --function-tag <tag>  
+## --function-tag \<tag>  
 Changes the C++ function tag (from the default `dllg`).  
 Make sure to define your own macro tag if you do!
-## --prepend <line>  
+## --prepend \<line>  
 Adds a line of code at the beginning of the auto-generated C++ file.
-## --append <line>  
+## --append \<line>  
 Adds a line of code at the end of the auto-generated C++ file.
-## --include <path>  
+## --include \<path>  
 Adds an `#include path` to the auto-generated C++ file.
-## --struct <value>  
+## --struct \<value>  
 Changes how C++ structs are converted to/from GML:
 
 * 1: always uses GML structs for C++ structs
@@ -41,5 +41,5 @@ if (value) {
 	array-based code
 }
 ```
-## --prefix <prefix>  
+## --prefix \<prefix>  
 Changes the prefix for GML functions - good to avoid name collisions between different extensions!
