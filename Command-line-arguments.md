@@ -1,6 +1,6 @@
 The following can be passed to the tool to adjust behaviour or output
 
-## <path>
+## \<path>
 Relative or absolute paths to files to be processed.  
 A path may contain `*` in a file name for simple wildcard matches (e.g. `interop_test/lib_*.cpp`).
 ## --gml \<path>
