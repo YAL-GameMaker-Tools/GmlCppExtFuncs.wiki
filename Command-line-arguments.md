@@ -1,8 +1,9 @@
 The following can be passed to the tool to adjust behaviour or output
 
 ## \<path>
-Relative or absolute paths to files to be processed.  
+Relative or absolute paths to files to be processed. Multiple can be specified.  
 A path may contain `*` in a file name for simple wildcard matches (e.g. `interop_test/lib_*.cpp`).
+
 ## --gml \<path>
 Path to the auto-generated GML file to be repopulated.
 ## --cpp \<path>
