@@ -20,7 +20,7 @@ Currently this is only handy for GMEdit since the default IDE doesn't do this ki
 // @dllg:docName SteamInventoryResult_t steam_inventory_result
 ```
 
-## cond
+## cond (change preprocessor condition)
 
 **Syntax**
 ```cpp
